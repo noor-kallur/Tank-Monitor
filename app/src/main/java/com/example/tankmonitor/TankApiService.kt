@@ -7,6 +7,6 @@ data class TankData(
 )
 
 interface TankApiService {
-    @GET("status") // Change this to your ESP32's endpoint
+    @GET("status")
     suspend fun getTankData(): TankData
 }
